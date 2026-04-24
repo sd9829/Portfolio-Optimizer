@@ -1,4 +1,4 @@
-# Portfolio Optimizer — Imagine RIT
+# Portfolio Optimizer
 
 An interactive web app that lets you pick stocks from 11 sectors and find the mathematically optimal portfolio allocation using Modern Portfolio Theory.
 
